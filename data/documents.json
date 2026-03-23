@@ -1,0 +1,43 @@
+[
+  {
+    "id": "recruitment-analytics",
+    "title": "Recruitment Analytics Platform",
+    "text": "A hiring intelligence platform scores applicants, highlights bottlenecks in the interview funnel, and gives recruiters a searchable history of candidate interactions. The product helps talent teams standardize candidate screening and improve recruiting throughput.",
+    "metadata": {
+      "domain": "hr-tech"
+    }
+  },
+  {
+    "id": "rag-infrastructure",
+    "title": "Vector Retrieval For LLM Apps",
+    "text": "This guide explains how embeddings, chunking, and retrieval pipelines support RAG applications. It covers vector indexing, semantic search, context ranking, and evaluation for large language model products.",
+    "metadata": {
+      "domain": "llm"
+    }
+  },
+  {
+    "id": "fraud-monitoring",
+    "title": "Fraud Monitoring Workflow",
+    "text": "Financial risk teams detect fraud anomalies by streaming transactions, ranking suspicious events, and sending high-risk cases to analysts. The workflow balances anomaly detection with clear operational dashboards.",
+    "metadata": {
+      "domain": "fintech"
+    }
+  },
+  {
+    "id": "support-automation",
+    "title": "Support Automation Playbook",
+    "text": "Support teams reduce resolution time by classifying tickets, routing customer issues, and surfacing knowledge base articles. Search quality matters because agents need to discover the right answer quickly.",
+    "metadata": {
+      "domain": "ops"
+    }
+  },
+  {
+    "id": "forecasting-stack",
+    "title": "Demand Forecasting Stack",
+    "text": "Operations analysts build dashboards for demand planning, probabilistic forecasts, and warehouse alerts. The system blends forecasting models with human review and exception handling.",
+    "metadata": {
+      "domain": "supply-chain"
+    }
+  }
+]
+
